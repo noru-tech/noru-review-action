@@ -2,8 +2,8 @@
   "action": "noru-review",
   "generated_by": "scripts/publish_actions.py",
   "note": "Generated on release. Edit upstream, never here.",
-  "source_commit": "2e22dfff542a15c11141e5d92c71bb59538b1927",
+  "source_commit": "bc98d9f368328d8fbc18b258dcac9076bb4857e1",
   "source_path": ".github/actions/noru-review",
   "source_repository": "noru-tech/noru-grc-engineering",
-  "version": "0.17.0"
+  "version": "0.17.1"
 }
